@@ -1,0 +1,30 @@
+# Compiled object files
+*.o
+*.obj
+
+# Executable files
+*.exe
+*.out
+*.app
+
+# Debug files
+*.log
+*.gch
+*.pch
+*.dSYM/
+*.ipch/
+
+# SQLite database file
+students.db
+
+# IDE-specific files
+.vscode/
+.idea/
+*.code-workspace
+cmake-build-debug/
+
+# MacOS system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
